@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://frontendendfaries.com/Project's gallery.html">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+    <title>Projects Gallery</title>
+</head>
+<body>
+ 
+   <header>
+    <img src="Images/logo.png" alt="Logo">
+    <h2>Frontended Faries</h2>
+    <p>Making Web Development Magical</p>
+    <nav>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="Events.html">Events</a></li>
+            <li><a href="Learn.html">Learn</a></li>
+            <li><a href="Project's gallery.html">Project's gallery</a></li>
+            <li><a href="Fairy Swag.html">Merch</a></li>
+        </ul>
+    </nav>
+   </header>
+
+  <main>
+    <h3>Projects Gallery</h3>
+    <p>Explore projects created by our learners and get inspired to build your own!</p>
+
+    <div class="slideshow-container">
+        <div class="slide active">
+            <h4>Learning Sessions</h4>
+            <div class="slide-images">
+                <img src="Images/Girls1.jpeg" alt="Daily Workshops">
+                <img src="Images/girls2.jpg" alt="Interactive Quiz">
+                <img src="Images/girl3.jpg" alt="Binary Learning">
+            </div>
+        </div>
+        
+        <div class="slide">
+            <h4>Group Activities</h4>
+            <div class="slide-images">
+                <img src="Images/group (1).jpeg" alt="Group Workshop">
+                <img src="Images/group2.jpeg" alt="Team Building">
+                <img src="Images/group3.jpeg" alt="Study Group">
+            </div>
+        </div>
+        
+        <div class="slide">
+            <h4>Hands-on Projects</h4>
+            <div class="slide-images">
+                <img src="Images/work1.jpeg" alt="Coding Workshop">
+                <img src="Images/work2.jpeg" alt="Project Development">
+            </div>
+        </div>
+        
+        <button class="prev" onclick="changeSlide(-1)">❮</button>
+        <button class="next" onclick="changeSlide(1)">❯</button>
+        
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </div>
+</main>
+
+     <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul class="social-links">
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Discord</a></li>
+                </ul>
+            </div>
+            
+        <div class="footer-bottom">
+            <p>&copy; 2025 Frontend Fairies. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    
+   </footer>
+   <script src="js/gallery.js"></script>
+   <script src="js/lightbox.js"></script>
+</body>
+</html>

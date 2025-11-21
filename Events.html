@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/events.css">
+    <title>Events - Frontend Fairies</title>
+</head>
+<body>
+    <header>
+        <img src="Images/logo.png" alt="Logo">
+        <h2>Frontended Faries</h2>
+        <p>Making Web Development Magical</p>
+        <nav>
+                <ul>
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                    <li><a href="Events.html" class="active">Events</a></li>
+                    <li><a href="Learn.html">Learn</a></li>
+                    <li><a href="Project's gallery.html">Project Gallery</a></li>
+                    <li><a href="Fairy Swag.html">Merch</a></li>
+                </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Upcoming Events</h1>
+            <p>Join our community of passionate frontend developers! From beginner-friendly workshops to competitive hackathons, there's something for everyone.</p>
+        </section>
+
+        <section class="events-container">
+            <div class="events-grid">
+
+                <article class="event-card">
+                    <span class="event-type workshop">Workshop</span>
+                    <h3>Frontend Fundamentals Bootcamp</h3>
+                    <div class="event-details">
+                        <p><strong>Date:</strong> Saturday, October 12, 2025</p>
+                        <p><strong>Time:</strong> 9:00 AM - 4:00 PM (GMT+2)</p>
+                        <p><strong>Location:</strong> Online via Zoom</p>
+                        <p><strong>Capacity:</strong> 50 participants</p>
+                        <p><strong>Price:</strong> Free</p>
+                    </div>
+                    <div class="event-description">
+                        <p>Perfect for beginners! Learn HTML5, CSS3, and JavaScript fundamentals through hands-on projects. Build your first responsive website and interactive features.</p>
+                        <ul>
+                            <li>Semantic HTML structure</li>
+                            <li>CSS Grid and Flexbox layouts</li>
+                            <li>JavaScript DOM manipulation</li>
+                            <li>Responsive design principles</li>
+                        </ul>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showRegistrationForm('Frontend Fundamentals Bootcamp', '2025-10-12')">Register Now</button>
+                        <button class="btn btn-secondary" onclick="addToGoogleCalendar('Frontend Fundamentals Bootcamp', '2025-10-12T09:00:00', '2025-10-12T16:00:00', 'Online via Zoom')">Add to Calendar</button>
+                    </div>
+                </article>
+
+            
+                <article class="event-card">
+                    <span class="event-type hackathon">Hackathon</span>
+                    <h3>Fairy Code Challenge 2025</h3>
+                    <div class="event-details">
+                        <p><strong>Date:</strong> Friday-Sunday, October 25-27, 2025</p>
+                        <p><strong>Time:</strong> 6:00 PM Friday - 6:00 PM Sunday</p>
+                        <p><strong>Location:</strong> Durban Innovation Hub, 123 Tech Street</p>
+                        <p><strong>Capacity:</strong> 120 participants (teams of 3-4)</p>
+                        <p><strong>Price:</strong> R150 per person (includes meals)</p>
+                    </div>
+                    <div class="event-description">
+                        <p>48-hour coding marathon! Build innovative web applications with your team. Prizes worth R25,000 to be won!</p>
+                        <ul>
+                            <li>Best Overall Project</li>
+                            <li>Most Creative Design</li>
+                            <li>Best Use of Modern Framework</li>
+                            <li>People's Choice Award</li>
+                        </ul>
+                        <p><strong>Sponsored by:</strong> TechCorp SA, WebDev Solutions, Code Academy</p>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showTeamFormation()">Form a Team</button>
+                        <button class="btn btn-secondary" onclick="showHackathonRules()">View Rules</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <span class="event-type meetup">Community Meetup</span>
+                    <h3>Monthly Developer Networking</h3>
+                    <div class="event-details">
+                        <p><strong>Date:</strong> Thursday, October 31, 2025</p>
+                        <p><strong>Time:</strong> 6:00 PM - 9:00 PM</p>
+                        <p><strong>Location:</strong> The Workspace Co-working, Gateway Mall</p>
+                        <p><strong>Capacity:</strong> 80 participants</p>
+                        <p><strong>Price:</strong> Free (light refreshments provided)</p>
+                    </div>
+                    <div class="event-description">
+                        <p>Connect with local developers, share experiences, and learn about industry trends. This month's focus: "The Future of Frontend Development"</p>
+                        <ul>
+                            <li>6:00 PM - Welcome & Networking</li>
+                            <li>6:30 PM - Lightning talks by community members</li>
+                            <li>7:30 PM - Panel discussion with industry experts</li>
+                            <li>8:30 PM - Open networking & refreshments</li>
+                        </ul>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showRegistrationForm('Monthly Developer Networking', '2025-10-31')">RSVP</button>
+                        <button class="btn btn-secondary" onclick="addToGoogleCalendar('Monthly Developer Networking', '2025-10-31T18:00:00', '2025-10-31T21:00:00', 'The Workspace Co-working, Gateway Mall')">Add to Calendar</button>
+                    </div>
+                </article>
+
+            
+                <article class="event-card">
+                    <span class="event-type conference">Conference</span>
+                    <h3>Frontend Fairies Annual Conference</h3>
+                    <div class="event-details">
+                        <p><strong>Date:</strong> Saturday, November 16, 2025</p>
+                        <p><strong>Time:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Location:</strong> Durban ICC, Hall 3</p>
+                        <p><strong>Capacity:</strong> 500 participants</p>
+                        <p><strong>Price:</strong> R450 (Early bird: R350 until Oct 15)</p>
+                    </div>
+                    <div class="event-description">
+                        <p>Our biggest event of the year! Join 500+ developers for a full day of inspiring talks, workshops, and networking.</p>
+                        <ul>
+                            <li>Sarah Chen - Senior Frontend Engineer at Netflix</li>
+                            <li>Marcus Johnson - Creator of PopularJS Framework</li>
+                            <li>Dr. Amina Patel - UX Research Lead at Google</li>
+                            <li>Local success stories from our community</li>
+                        </ul>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showRegistrationForm('Frontend Fairies Annual Conference', '2025-11-16')">Buy Tickets</button>
+                        <button class="btn btn-secondary" onclick="addToGoogleCalendar('Frontend Fairies Annual Conference', '2025-11-16T08:00:00', '2025-11-16T18:00:00', 'Durban ICC, Hall 3')">Add to Calendar</button>
+                    </div>
+                </article>
+
+            
+                <article class="event-card">
+                    <span class="event-type workshop">Workshop</span>
+                    <h3>React Mastery Workshop</h3>
+                    <div class="event-details">
+                        <p><strong>Date:</strong> Saturday, November 23, 2025</p>
+                        <p><strong>Time:</strong> 9:00 AM - 5:00 PM</p>
+                        <p><strong>Location:</strong> Online via Zoom + Discord</p>
+                        <p><strong>Capacity:</strong> 35 participants</p>
+                        <p><strong>Price:</strong> R299 (includes course materials)</p>
+                    </div>
+                    <div class="event-description">
+                        <p>Intermediate-level workshop for developers wanting to master React. Build a complete e-commerce application from scratch.</p>
+                        <ul>
+                            <li>Basic JavaScript knowledge</li>
+                            <li>Familiarity with HTML/CSS</li>
+                            <li>Understanding of ES6+ features</li>
+                        </ul>
+                        <p><strong>Includes:</strong> Source code, deployment guide, 30-day Discord support</p>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showRegistrationForm('React Mastery Workshop', '2025-11-23')">Enroll Now</button>
+                        <button class="btn btn-secondary" onclick="addToGoogleCalendar('React Mastery Workshop', '2025-11-23T09:00:00', '2025-11-23T17:00:00', 'Online via Zoom + Discord')">Add to Calendar</button>
+                    </div>
+                </article>
+
+            
+                <article class="event-card">
+                    <span class="event-type meetup">Special Event</span>
+                    <h3>Women in Tech Empowerment Session</h3>
+                    <div class="event-details">
+                        <p><strong>Date:</strong> Saturday, December 7, 2025</p>
+                        <p><strong>Time:</strong> 2:00 PM - 5:00 PM</p>
+                        <p><strong>Location:</strong> University of KwaZulu-Natal, Westville Campus</p>
+                        <p><strong>Capacity:</strong> 150 participants</p>
+                        <p><strong>Price:</strong> Free</p>
+                    </div>
+                    <div class="event-description">
+                        <p>Empowering women to excel in frontend development. Panel discussions, mentorship matching, and skill-building activities.</p>
+                        <ul>
+                            <li>1-on-1 mentorship matching</li>
+                            <li>Career guidance sessions</li>
+                            <li>Portfolio review clinic</li>
+                            <li>Networking with successful women in tech</li>
+                        </ul>
+                        <p><strong>Sponsored by:</strong> Women in Tech SA, Google Developer Groups</p>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showRegistrationForm('Women in Tech Empowerment Session', '2025-12-07')">Register</button>
+                        <button class="btn btn-secondary" onclick="addToGoogleCalendar('Women in Tech Empowerment Session', '2025-12-07T14:00:00', '2025-12-07T17:00:00', 'University of KwaZulu-Natal, Westville Campus')">Add to Calendar</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="upcoming-section">
+            <h2>More Events Coming Soon</h2>
+            <div class="upcoming-events">
+                <div class="upcoming-event">
+                    <h4>Vue.js Workshop Series</h4>
+                    <p>January 2026 - 4-part workshop series covering Vue.js from basics to advanced concepts</p>
+                </div>
+                <div class="upcoming-event">
+                    <h4>Mobile-First Design Workshop</h4>
+                    <p>February 2026 - Learn responsive design patterns and mobile optimization techniques</p>
+                </div>
+                <div class="upcoming-event">
+                    <h4>Spring Hackathon</h4>
+                    <p>March 2026 - Our biggest hackathon yet with international judges and prizes</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-signup">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to our newsletter to be the first to know about new events, workshops, and community updates.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!')">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </section>
+
+        <!-- Registration Modal -->
+        <div id="registrationModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('registrationModal')">&times;</span>
+                <h2 id="modalTitle">Event Registration</h2>
+                <form id="registrationForm" onsubmit="submitRegistration(event)">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">Experience Level</label>
+                        <select id="experience" name="experience">
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="dietary">Dietary Requirements</label>
+                        <input type="text" id="dietary" name="dietary" placeholder="Any allergies or dietary restrictions">
+                    </div>
+                    <div class="form-group">
+                        <label for="expectations">What do you hope to learn?</label>
+                        <textarea id="expectations" name="expectations" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Complete Registration</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Team Formation Modal -->
+        <div id="teamModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('teamModal')">&times;</span>
+                <h2>Hackathon Team Formation</h2>
+                <div class="team-options">
+                    <div class="random-team">
+                        <h3>Join Random Team</h3>
+                        <div class="team-suggestion">
+                            <p><strong>Team Name:</strong> <span id="randomTeamName">Code Wizards</span></p>
+                            <p><strong>Members:</strong> 2/4</p>
+                            <p><strong>Skills:</strong> React, Node.js, UI/UX</p>
+                            <button class="btn btn-primary" onclick="joinRandomTeam()">Join This Team</button>
+                            <button class="btn btn-secondary" onclick="generateRandomTeam()">Show Another Team</button>
+                        </div>
+                    </div>
+                    <div class="create-team">
+                        <h3>Create Your Own Team</h3>
+                        <form id="teamForm" onsubmit="createTeam(event)">
+                            <div class="form-group">
+                                <label for="teamName">Team Name *</label>
+                                <input type="text" id="teamName" name="teamName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="teamDescription">Team Description</label>
+                                <textarea id="teamDescription" name="teamDescription" rows="3" placeholder="What's your team about?"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="skillsNeeded">Skills Needed</label>
+                                <input type="text" id="skillsNeeded" name="skillsNeeded" placeholder="e.g., Frontend, Backend, Design">
+                            </div>
+                            <button type="submit" class="btn btn-primary">Create Team</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rules Modal -->
+        <div id="rulesModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('rulesModal')">&times;</span>
+                <h2>Fairy Code Challenge 2025 - Official Rules</h2>
+                <div class="rules-content">
+                    <h3>🏆 Competition Overview</h3>
+                    <ul>
+                        <li>48-hour coding marathon from Friday 6:00 PM to Sunday 6:00 PM</li>
+                        <li>Teams of 3-4 members (no solo participants)</li>
+                        <li>Build innovative web applications using any technology stack</li>
+                        <li>All code must be written during the event period</li>
+                    </ul>
+
+                    <h3>📋 Eligibility</h3>
+                    <ul>
+                        <li>Open to developers of all skill levels</li>
+                        <li>Must be 16+ years old (under 18 requires guardian consent)</li>
+                        <li>Students and professionals welcome</li>
+                        <li>International participants can join remotely</li>
+                    </ul>
+
+                    <h3>🛠️ Technical Requirements</h3>
+                    <ul>
+                        <li>Projects must be web-based applications</li>
+                        <li>Use of APIs and libraries is encouraged</li>
+                        <li>Code must be hosted on GitHub with clear README</li>
+                        <li>Live demo required for final presentation</li>
+                    </ul>
+
+                    <h3>🎯 Judging Criteria</h3>
+                    <ul>
+                        <li><strong>Innovation (30%):</strong> Creativity and uniqueness of the solution</li>
+                        <li><strong>Technical Implementation (25%):</strong> Code quality and architecture</li>
+                        <li><strong>User Experience (25%):</strong> Design and usability</li>
+                        <li><strong>Presentation (20%):</strong> Demo quality and team communication</li>
+                    </ul>
+
+                    <h3>🏅 Prizes</h3>
+                    <ul>
+                        <li><strong>1st Place:</strong> R10,000 + Internship opportunities</li>
+                        <li><strong>2nd Place:</strong> R7,500 + Tech gadgets</li>
+                        <li><strong>3rd Place:</strong> R5,000 + Course vouchers</li>
+                        <li><strong>Best Design:</strong> R2,500 + Design software licenses</li>
+                    </ul>
+
+                    <h3>📝 Code of Conduct</h3>
+                    <ul>
+                        <li>Respect all participants and organizers</li>
+                        <li>No harassment or discrimination tolerated</li>
+                        <li>Help create an inclusive environment</li>
+                        <li>Report any issues to organizers immediately</li>
+                    </ul>
+
+                    <h3>⚠️ Disqualification</h3>
+                    <ul>
+                        <li>Using pre-written code (except boilerplates)</li>
+                        <li>Violating code of conduct</li>
+                        <li>Missing final presentation</li>
+                        <li>Submitting after deadline</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul class="social-links">
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Discord</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Frontend Fairies. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+    <script src="js/events.js"></script>
+</body>
+</html>

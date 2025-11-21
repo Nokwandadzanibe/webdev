@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /Index.html
+Allow: /About.html
+Allow: /Contact.html
+Allow: /Events.html
+Allow: /Project's gallery.html
+Allow: /Fairy Swag.html
+Disallow: /Learn.html
+Disallow: /Dashboard.html
+Disallow: /js/
+Disallow: /css/
+Disallow: /Images/
+
+Sitemap: https://frontendendfaries.com/sitemap.xml

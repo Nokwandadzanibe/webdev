@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contactstyle.css">
+    <title>Contact - Frontend Fairies</title>
+</head>
+<body>
+
+    <header>
+     <img src="Images/logo.png" alt="Logo">
+     <h2>Frontended Faries</h2>
+     <p>Making Web Development Magical</p>
+    <nav>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="Events.html">Events</a></li>
+            <li><a href="Learn.html">Learn</a></li>
+            <li><a href="Project's gallery.html">Project's gallery</a></li>
+            <li><a href="Fairy Swag.html">Merch</a></li>
+
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <section class="page-header">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you! Reach out to us for any questions, collaborations, or just to say hello.</p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <div class="info-card">
+                    <div class="icon">📧</div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:nokwanda18dzanibe@gmail.com">nokwanda18dzanibe@gmail.com</a></p>
+                    <p><a href="mailto:events@frontendfairies.co.za">events@frontendfairies.co.za</a></p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="icon">📱</div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:0685118017">068 511 8017</a></p>
+                    <p><a href="tel:+27311234567">+27 31 123 4567</a></p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="icon">📍</div>
+                    <h3>Address</h3>
+                    <p>477 Anton Lembede Street<br>
+                    Durban Central<br>
+                    Durban, South Africa</p>
+                </div>
+                
+
+            </div>
+
+            <div class="contact-form-section">
+                <h2>Send us a Message</h2>
+                <form id="contactForm" onsubmit="submitContactForm(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">First Name *</label>
+                            <input type="text" name="name" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="surname">Last Name *</label>
+                            <input type="text" name="surname" id="surname" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" name="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select name="subject" id="subject">
+                            <option value="general">General Inquiry</option>
+                            <option value="events">Event Information</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="support">Technical Support</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea name="message" id="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="info-card" style="max-width: 600px; margin: 1rem auto;">
+            <div class="icon">⏰</div>
+            <h3>Office Hours</h3>
+            <p>Monday - Friday: 9:00 AM - 5:00 PM<br>
+            Saturday: 10:00 AM - 2:00 PM<br>
+            Sunday: Closed</p>
+        </section>
+
+        <section class="location-section">
+            <h2>Visit Our Office</h2>
+            <p>Come visit us at our Durban location. We're always happy to meet fellow developers!</p>
+            <div class="map-container">
+                <iframe width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=400&amp;hl=en&amp;q=477%20Anton%20lembede%20durban+(Frontend%20Fairies)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe>
+            </div>
+        </section>    
+    </main>
+    <footer>
+
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul class="social-links">
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Discord</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Frontend Fairies. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+    <script src="js/contact.js"></script>
+</body>
+</html>
